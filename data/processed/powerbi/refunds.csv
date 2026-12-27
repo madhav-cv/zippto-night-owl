@@ -1,0 +1,9 @@
+city,day_part,refund_rows,refunded_gmv_inr,net_gmv_inr
+Bengaluru,day,1412,464301.13,32119888.75
+Bengaluru,night,517,184738.82,32119888.75
+Gurugram,day,753,249175.22,17013914.02
+Gurugram,night,258,88577.68,17013914.02
+Hyderabad,day,709,229328.89,16812980.89
+Hyderabad,night,274,90710.04,16812980.89
+Mumbai,day,1351,436079.43,29161024.59
+Mumbai,night,436,153085.98,29161024.59

@@ -1,0 +1,2 @@
+delivered_orders_all_period,delivered_orders_since_launch,night_delivered_orders_since_launch,night_order_share_pct,night_average_gmv_inr,day_average_gmv_inr,night_on_time_pct,day_on_time_pct,night_repeat_rate_pct,net_gmv_since_launch_inr,night_refund_rate_pct,day_refund_rate_pct,night_contribution_margin_per_order_inr,day_contribution_margin_per_order_inr,allocated_night_store_cost_inr,duplicate_order_rows_removed,raw_rows_with_utc_timestamp
+316981,173726,29343,16.89,475.08,575.3,80.31,66.58,85.72,95107808.25,3.71,1.66,-21.52,97.17,2060800.0,3702,102224

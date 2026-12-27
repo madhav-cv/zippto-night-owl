@@ -1,0 +1,5 @@
+city,delivered_orders,delivered_gmv_inr,night_delivered_orders,total_base_margin_inr,night_delivered_gmv_inr,night_base_margin_inr,night_enabled_store_count,launch_store_nights,allocated_night_store_cost_inr,night_contribution_margin_per_order_inr,net_gmv_inr,city_rank_by_net_gmv,city_rank_by_night_margin
+Bengaluru,58749,32768928.7,10070,5218479.6402,4806626.25,497384.2772,4,224,515200.0,-1.77,32119888.75,1,4
+Mumbai,53326,29750190.0,8973,4739345.6842,4243680.65,430778.4194,4,224,515200.0,-9.41,29161024.59,2,3
+Gurugram,31009,17351666.92,5239,2765622.1724,2469618.56,249820.0482,4,224,515200.0,-50.65,17013914.02,3,2
+Hyderabad,30642,17133019.82,5061,2736152.8328,2420228.8,251303.8256,4,224,515200.0,-52.14,16812980.89,4,1
